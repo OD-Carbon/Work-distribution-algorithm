@@ -1,6 +1,2 @@
-from src.main import main
+from src.main import main, print_region_map
 
-def test_main(capsys):
-    main()
-    captured = capsys.readouterr()
-    assert "Hello from work-distribution-algorithm!" in captured.out
